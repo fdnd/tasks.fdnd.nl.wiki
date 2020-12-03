@@ -150,8 +150,7 @@ Hieronder een tabel met de features:
 
 - Moeilijkheidsgraad (moeilijk -> makkelijk & makkelijk -> moeilijk)
 
-Svelte
-
+## Svelte
 
 ### **Wat is Svelte?**
 
