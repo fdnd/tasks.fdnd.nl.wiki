@@ -128,6 +128,7 @@ Hieronder een tabel met de features:
 
 
 
+
 2. Filteren taken:
 
 - Op individuele semesters met bijbehorende sprints
@@ -137,6 +138,7 @@ Hieronder een tabel met de features:
 - 5 moeilijkheidsgraden
 
 - Opdrachtgevers
+
 
 
 
